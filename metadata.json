@@ -1,0 +1,5 @@
+{
+  "name": "Physical Pendulum Explorer",
+  "description": "An interactive physics simulation for exploring the mechanics of a physical pendulum, its period, and its equivalent simple pendulum.",
+  "requestFramePermissions": []
+}
